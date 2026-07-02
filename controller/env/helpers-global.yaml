@@ -1,0 +1,4 @@
+helpersGlobal:
+  # View (TemplateWizard, POST /render); vazio -> env TEMPLATEWIZARD_URL
+  templateWizardUrl: ""
+  template: /helpers-global/overview

@@ -1,0 +1,11 @@
+routes:
+  - id: helpers_global.overview
+    path: /admin/helpers
+    method: GET
+    type: page
+    workflow: helpers_global.overview
+    summary: Catalogo de funcoes helper por modulo (com codigo)
+    auth:
+      required: true
+    response:
+      contentType: text/html

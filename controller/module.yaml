@@ -1,0 +1,6 @@
+id: helpers-global
+enabled: true
+namespace: helpers_global
+# Catalogo de helpers: todas as funcoes disponiveis por modulo, com o
+# codigo de cada uma (via context.registry.helpers).
+dependencies: [session]
