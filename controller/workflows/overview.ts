@@ -63,17 +63,17 @@ export default defineWorkflow({
 
     async render(context) {
       const config = asObject(context.env.helpersGlobal);
-      const templateWizardUrl =
-        String(config.templateWizardUrl ?? "") || process.env.TEMPLATEWIZARD_URL || "http://127.0.0.1:8080";
+      const templateUrl =
+        String(config.templateUrl ?? "") || process.env.YAMATO_TEMPLATE_URL || "http://127.0.0.1:8080";
       const templateRoute = String(config.template ?? "/helpers-global/overview");
 
-      const response = await fetch(`${templateWizardUrl}/render`, {
+      const response = await fetch(`${templateUrl}/render`, {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ route: templateRoute, data: context.state.view }),
       });
       if (!response.ok) {
-        throw new Error(`TemplateWizard /render (helpers-global) falhou: HTTP ${response.status} (${await response.text()})`);
+        throw new Error(`Yamato Template Wizard /render (helpers-global) falhou: HTTP ${response.status} (${await response.text()})`);
       }
       context.output.html = await response.text();
     },

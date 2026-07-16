@@ -2,7 +2,7 @@ module: "helpers-global"
 base_route: "/helpers-global"
 templates_dir: "templates"
 
-# Catalogo de funcoes helper renderizado pelo workflowcms (POST /render).
+# Catalogo de funcoes helper renderizado pelo runtime (POST /render).
 # Cada helper module vira um card com um carrossel: um slide por funcao,
 # mostrando o codigo (scroll-snap + botoes, sem biblioteca).
 
