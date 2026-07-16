@@ -1,4 +1,4 @@
 helpersGlobal:
-  # View (TemplateWizard, POST /render); vazio -> env TEMPLATEWIZARD_URL
-  templateWizardUrl: ""
+  # View (Yamato Template Wizard, POST /render); vazio -> env YAMATO_TEMPLATE_URL
+  templateUrl: ""
   template: /helpers-global/overview
